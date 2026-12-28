@@ -1,0 +1,15 @@
+{
+  "name": "Study",
+  "short_name": "Study",
+  "description": "소설, 바둑, 음악을 한곳에서 여는 앱",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#12443f",
+  "theme_color": "#12443f",
+  "lang": "ko",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
